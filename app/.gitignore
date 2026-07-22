@@ -1,0 +1,14 @@
+# Never commit credentials
+.env
+server/.env
+
+# Dependencies
+node_modules/
+
+# Build output
+client/dist/
+
+# OS / editor
+.DS_Store
+*.log
+server/data/
